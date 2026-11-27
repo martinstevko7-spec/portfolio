@@ -35,10 +35,11 @@ Cleaned, general versions of Claude Code skills I use daily. The originals hold 
 
 ## Certificates
 
+- **Claude Code in Action**, Anthropic Claude Academy, Nov 2026 · [verify](https://academy.claude.com/verify/f5fb715e266906938ffa40f9acfecc5c)
 - **Claude Code 101**, Anthropic Claude Academy, Nov 2026 · [verify](https://academy.claude.com/verify/4a4f2447a547364d01a158b654785c40)
 - **Claude 101**, Anthropic Claude Academy, Nov 2026 · [verify](https://academy.claude.com/verify/c72008f88a7258598a2800376f3966f4)
 
-<a href="https://academy.claude.com/verify/4a4f2447a547364d01a158b654785c40"><img src="images/claude-code-101.png" alt="Claude Code 101 badge" width="260"></a> <a href="https://academy.claude.com/verify/c72008f88a7258598a2800376f3966f4"><img src="images/claude-101.png" alt="Claude 101 badge" width="260"></a>
+<a href="https://academy.claude.com/verify/f5fb715e266906938ffa40f9acfecc5c"><img src="images/claude-code-in-action.png" alt="Claude Code in Action badge" width="260"></a> <a href="https://academy.claude.com/verify/4a4f2447a547364d01a158b654785c40"><img src="images/claude-code-101.png" alt="Claude Code 101 badge" width="260"></a> <a href="https://academy.claude.com/verify/c72008f88a7258598a2800376f3966f4"><img src="images/claude-101.png" alt="Claude 101 badge" width="260"></a>
 
 ## About me
 
